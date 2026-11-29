@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedro Vinicius Dias Almeida — Desenvolvedor de Software &amp; Dados</title>
+  <meta name="description" content="Portfólio de Pedro Vinicius Dias Almeida, estudante de Ciência da Computação no IFCE – Campus Iguatu focado em desenvolvimento de software web e mobile, bancos de dados relacionais, análise de dados e arquitetura de sistemas.">
+  <meta property="og:title" content="Pedro Vinicius Dias Almeida — Desenvolvedor de Software &amp; Dados">
+  <meta property="og:description" content="Desenvolvedor de Software focado em Web, Mobile, Bancos de Dados Relacionais e Análise de Dados. Projetos em PHP, TypeScript, Python, Flutter e Angular.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A0224">
+
+  <!-- Fontes Editoriais (Gambarino para Display/Títulos + Geist / Geist Mono para UI e Código) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=gambarino@400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="./node_modules/lenis/dist/lenis.css">
+  <link rel="stylesheet" href="./styles.css">
+
+  <script>
+    // Até as animações GSAP ficarem prontas, os elementos de entrada inicial aguardam em estado preparado.
+    document.documentElement.classList.add("is-motion-pending");
+  </script>
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+  <div class="page_wrap">
+    <!-- ===================================================================
+         HEADER FLUTUANTE EM PÍLULA (Padrão Estrutural do Vídeo)
+         =================================================================== -->
+    <header role="banner" class="nav_wrap navbar">
+      <div class="nav_contain u-container">
+        <div class="nav_layout">
+          <a href="#inicio" aria-current="page" class="nav_brand navbar-brand" aria-label="Pedro Vinicius — Início">
+            <span class="nav_brand_mark" aria-hidden="true">PV</span>
+            <span class="nav_brand_name">Pedro Vinicius</span>
+          </a>
+
+          <nav role="navigation" id="menu-principal" class="nav_menu navbar-menu" aria-label="Navegação principal">
+            <div class="nav_menu_left">
+              <div class="nav_dropdown_wrap dropdown">
+                <button
+                  type="button"
+                  class="nav_dropdown_toggle dropdown-toggle"
+                  id="stack-toggle"
+                  aria-controls="stack-lista"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  <span class="nav_link_text">Stack</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" class="nav_dropdown_icon" aria-hidden="true">
+                    <path d="M9.75 4.5L6 8.25L2.25 4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </button>
+                <div class="nav_dropdown_menu dropdown-list" id="stack-lista" role="menu" aria-labelledby="stack-toggle">
+                  <a href="#stack-web" class="nav_link_wrap is-dropdown link-block" role="menuitem">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="nav_link_icon" aria-hidden="true">
+                      <path d="M32.9422 27.9422L25.4422 35.4422C25.1977 35.6867 24.8023 35.6867 24.5578 35.4422C24.3133 35.1977 24.3133 34.8023 24.5578 34.5578L30.9906 28.125H10C9.65482 28.125 9.375 27.8452 9.375 27.5V5C9.375 4.65482 9.65482 4.375 10 4.375C10.3452 4.375 10.625 4.65482 10.625 5V26.875H30.9906L24.5578 20.4422C24.3133 20.1977 24.3133 19.8023 24.5578 19.5578C24.8023 19.3133 25.1977 19.3133 25.4422 19.5578L32.9422 27.0578C33.1867 27.3023 33.1867 27.6977 32.9422 27.9422Z" fill="currentColor"></path>
+                    </svg>
+                    <span class="nav_link_text">Desenvolvimento Web &amp; Mobile</span>
+                  </a>
+                  <a href="#stack-dados" class="nav_link_wrap is-dropdown link-block" role="menuitem">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="nav_link_icon" aria-hidden="true">
+                      <path d="M32.9422 27.9422L25.4422 35.4422C25.1977 35.6867 24.8023 35.6867 24.5578 35.4422C24.3133 35.1977 24.3133 34.8023 24.5578 34.5578L30.9906 28.125H10C9.65482 28.125 9.375 27.8452 9.375 27.5V5C9.375 4.65482 9.65482 4.375 10 4.375C10.3452 4.375 10.625 4.65482 10.625 5V26.875H30.9906L24.5578 20.4422C24.3133 20.1977 24.3133 19.8023 24.5578 19.5578C24.8023 19.3133 25.1977 19.3133 25.4422 19.5578L32.9422 27.0578C33.1867 27.3023 33.1867 27.6977 32.9422 27.9422Z" fill="currentColor"></path>
+                    </svg>
+                    <span class="nav_link_text">Backend, Dados &amp; Análise</span>
+                  </a>
+                  <a href="#stack-gestao" class="nav_link_wrap is-dropdown is-last link-block" role="menuitem">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="nav_link_icon" aria-hidden="true">
+                      <path d="M32.9422 27.9422L25.4422 35.4422C25.1977 35.6867 24.8023 35.6867 24.5578 35.4422C24.3133 35.1977 24.3133 34.8023 24.5578 34.5578L30.9906 28.125H10C9.65482 28.125 9.375 27.8452 9.375 27.5V5C9.375 4.65482 9.65482 4.375 10 4.375C10.3452 4.375 10.625 4.65482 10.625 5V26.875H30.9906L24.5578 20.4422C24.3133 20.1977 24.3133 19.8023 24.5578 19.5578C24.8023 19.3133 25.1977 19.3133 25.4422 19.5578L32.9422 27.0578C33.1867 27.3023 33.1867 27.6977 32.9422 27.9422Z" fill="currentColor"></path>
+                    </svg>
+                    <span class="nav_link_text">Análise, Gestão &amp; Ferramentas</span>
+                  </a>
+                </div>
+              </div>
+
+              <a href="#projetos" class="nav_link_wrap link-block">
+                <span class="nav_link_text">Projetos</span>
+              </a>
+              <a href="#sobre" class="nav_link_wrap link-block">
+                <span class="nav_link_text">Sobre</span>
+              </a>
+              <a href="#trajetoria" class="nav_link_wrap link-block">
+                <span class="nav_link_text">Trajetória</span>
+              </a>
+            </div>
+
+            <a href="#contato" class="nav_btn_wrap link-block">
+              <span class="nav_btn_clip">
+                <span class="nav_btn_text">Fale comigo</span>
+                <span aria-hidden="true" class="nav_btn_text is-hover">Fale comigo</span>
+              </span>
+            </a>
+          </nav>
+
+          <button
+            type="button"
+            class="nav_hamburger navbar-button"
+            aria-label="Abrir menu"
+            aria-controls="menu-principal"
+            aria-expanded="false"
+          >
+            <span class="nav_hamburger_layout">
+              <span class="nav_hamburger_line is-top"></span>
+              <span class="nav_hamburger_line is-bottom"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="page_main">
+      <!-- ===================================================================
+           SEÇÃO 1: HERO EDITORIAL FULL-BLEED (Paleta Roxo Profundo + Branco)
+           =================================================================== -->
+      <section id="inicio" data-load="hero" class="section_hero u-theme-dark">
+        <div class="hero_visual_bg">
+          <!-- TODO: Inserir imagem [foto de capa/retrato editorial ou workspace em tom escuro — dimensão recomendada: 1920x1080px, formato WebP/AVIF]
+               Para usar imagem real, substitua ou insira <img src="./assets/hero-cover.webp" alt="Pedro Vinicius Dias Almeida" class="u-cover-absolute" data-load="image"> -->
+          <div class="hero_placeholder_canvas" data-load="image" aria-hidden="true">
+            <div class="hero_placeholder_grid"></div>
+          </div>
+
+          <!-- Placeholder visual estruturado no lado direito (substituível por retrato ou destaque visual) -->
+          <div class="hero_media_frame" aria-hidden="true">
+            <div class="hero_media_header">
+              <div class="hero_media_dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="hero_media_label">portfolio.profile.json</span>
+            </div>
+            <div class="hero_media_body">
+              <div class="hero_code_line"><span class="hero_code_num">01</span><span class="hero_code_key">developer</span>: <span class="hero_code_val">"Pedro Vinicius Dias Almeida"</span></div>
+              <div class="hero_code_line"><span class="hero_code_num">02</span><span class="hero_code_key">location</span>: <span class="hero_code_val">"Iguatu, Ceará, Brasil"</span></div>
+              <div class="hero_code_line"><span class="hero_code_num">03</span><span class="hero_code_key">degree</span>: <span class="hero_code_val">"Ciência da Computação · IFCE"</span></div>
+              <div class="hero_code_line"><span class="hero_code_num">04</span><span class="hero_code_key">core_stack</span>: <span class="hero_code_val">["PHP", "TS", "Python", "Flutter", "SQL"]</span></div>
+              <div class="hero_code_line"><span class="hero_code_num">05</span><span class="hero_code_key">data_tools</span>: <span class="hero_code_val">["PostgreSQL", "Power BI", "Excel"]</span></div>
+            </div>
+            <div class="hero_media_footer">
+              <span>Status: Disponível para estágio</span>
+              <span class="hero_placeholder_badge">Slot mídia · 1200×900</span>
+            </div>
+          </div>
+
+          <div class="hero_scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="u-container">
+          <div class="hero_visual_wrap">
+            <div class="hero_visual_layout">
+              <div class="hero_visual_title">
+                <div data-load="fade-left" class="hero_visual_eyebrow">
+                  <div class="eyebrow_wrap">
+                    <span class="eyebrow_marker" aria-hidden="true"></span>
+                    <span class="g_eyebrow_text">Disponível para estágio e projetos · Iguatu, Ceará</span>
+                  </div>
+                </div>
+                <div data-load="heading" class="hero_visual_heading">
+                  <h1 class="g_heading u-text-style-h2 is-heading-display">Software sólido.<br>Dados com clareza.</h1>
+                </div>
+              </div>
+
+              <div class="hero_visual_content">
+                <p data-load="fade-left" class="hero_visual_description">
+                  Sou <strong>Pedro Vinicius Dias Almeida</strong>, estudante de Ciência da Computação no IFCE com perfil analítico e orientado a processos — construindo aplicações web e mobile, sistemas com bancos de dados relacionais (SQL/PostgreSQL), integração de APIs e soluções baseadas em dados.
+                </p>
+
+                <div data-load="fade-left" class="hero_visual_cta u-btn-group">
+                  <a href="#projetos" class="btn_main_wrap link-block">
+                    <span class="btn_main_inner">
+                      <span class="btn_main_clip">
+                        <span class="btn_main_text">Ver projetos</span>
+                        <span aria-hidden="true" class="btn_main_text is-hover">Ver projetos</span>
+                      </span>
+                    </span>
+                    <span class="btn_main_secondary" aria-hidden="true">
+                      <span class="btn_main_icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                          <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                          <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                        </svg>
+                      </span>
+                    </span>
+                  </a>
+
+                  <a href="https://github.com/pedrovinicius-dias" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-ghost-dark link-block">
+                    <span class="btn_main_inner">
+                      <span class="btn_main_clip">
+                        <span class="btn_main_text">GitHub</span>
+                        <span aria-hidden="true" class="btn_main_text is-hover">GitHub</span>
+                      </span>
+                    </span>
+                    <span class="btn_main_secondary" aria-hidden="true">
+                      <span class="btn_main_icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                          <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                          <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                        </svg>
+                      </span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Máscara geométrica inferior direita (assinatura do modelo) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 63" fill="none" class="hero_visual_mask" aria-hidden="true">
+          <path d="M315 63H0C3.69958 63 6.72204 61.3091 8.79199 59.041L42.4082 11.3887C43.9071 9.26393 46.3451 8 48.9453 8H307C311.418 8 315 4.41828 315 0V63Z" fill="currentColor"></path>
+        </svg>
+      </section>
+
+      <!-- ===================================================================
+           SEÇÃO 2: FAIXA DE INDICADORES / DESTAQUES (Fundo Lavanda Suave)
+           =================================================================== -->
+      <section class="u-section is-stats-alt" aria-label="Destaques da formação e atuação">
+        <div class="g_section_padding is-pad-small"></div>
+        <div class="u-container">
+          <div class="stats_row_wrap">
+            <div class="stats_row_title">
+              <h2 class="g_heading u-text-style-h2 is-heading-h4">Frentes que guiam o meu trabalho</h2>
+            </div>
+            <div class="stats_row_content">
+              <div class="card_stat_wrap">
+                <div data-scroll="heading" class="card_stat_number u-text-style-h4">IFCE</div>
+                <p class="card_stat_description u-text-style-extra-small">Ciência da Computação · 2026–2029</p>
+              </div>
+              <div class="card_stat_wrap">
+                <div data-scroll="heading" class="card_stat_number u-text-style-h4">Web</div>
+                <p class="card_stat_description u-text-style-extra-small">PHP · TypeScript · Python</p>
+              </div>
+              <div class="card_stat_wrap">
+                <div data-scroll="heading" class="card_stat_number u-text-style-h4">Mobile</div>
+                <p class="card_stat_description u-text-style-extra-small">Flutter · Angular · JS</p>
+              </div>
+              <div class="card_stat_wrap">
+                <div data-scroll="heading" class="card_stat_number u-text-style-h4">Dados</div>
+                <p class="card_stat_description u-text-style-extra-small">SQL · PostgreSQL · Power BI</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="g_section_padding is-pad-small"></div>
+      </section>
+
+      <!-- ===================================================================
+           SEÇÃO 3: SPLIT SOBRE MIM (Imagem Angulada à Esquerda + Bio)
+           =================================================================== -->
+      <section id="sobre" class="u-section">
+        <div class="g_section_padding is-pad-large"></div>
+        <div class="u-container">
+          <div class="split_main_wrap">
+            <div class="split_main_visual split-visual-cell">
+              <!-- TODO: Inserir imagem [retrato profissional de Pedro Vinicius ou foto de workspace — dimensão recomendada: 1080x1350px, proporção 4:5]
+                   Substitua o bloco .img_placeholder por: <img data-scroll="image" src="./assets/pedro-profile.webp" alt="Pedro Vinicius Dias Almeida" class="u-cover-absolute"> -->
+              <div class="img_placeholder" data-scroll="image" role="img" aria-label="Espaço reservado para foto de perfil de Pedro Vinicius">
+                <div class="placeholder_top">
+                  <span class="placeholder_chip">FOTO DE PERFIL</span>
+                  <span class="placeholder_chip">4 : 5</span>
+                </div>
+                <div class="placeholder_center">
+                  <div class="placeholder_icon_box" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                  </div>
+                  <div class="placeholder_title">Pedro Vinicius Dias Almeida</div>
+                  <div class="placeholder_hint">Substituir por retrato profissional ou setup · 1080×1350px</div>
+                </div>
+                <div class="placeholder_wireframe" aria-hidden="true">
+                  <div class="wire_bar is-accent"></div>
+                  <div class="wire_bar is-wide"></div>
+                  <div class="wire_bar is-mid"></div>
+                </div>
+              </div>
+
+              <!-- Máscaras anguladas superior direita e inferior esquerda (fiel ao vídeo) -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 48" fill="none" class="split_main_mask" aria-hidden="true">
+                <path d="M225 0H0C3.79228 0 6.89047 1.72683 9.01229 4.04322L39.3706 36.369C40.907 38.539 43.4061 39.8298 46.0715 39.8298H216.8C221.329 39.8298 225 43.4877 225 48V0Z" fill="currentColor"></path>
+              </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 48" fill="none" class="split_main_mask is-bottom" aria-hidden="true">
+                <path d="M0 48H224C220.225 48 217.14 46.2732 215.028 43.9568L184.804 11.631C183.275 9.46104 180.787 8.17021 178.133 8.17021H8.16402C3.65515 8.17021 0 4.51228 0 0V48Z" fill="currentColor"></path>
+              </svg>
+            </div>
+
+            <div class="split_main_content">
+              <div class="split_main_top u-vflex-stretch-top u-gap-medium">
+                <div data-scroll="fade-left" class="split_main_eyebrow">
+                  <div class="eyebrow_wrap">
+                    <span class="eyebrow_marker" aria-hidden="true"></span>
+                    <span class="g_eyebrow_text">Sobre mim</span>
+                  </div>
+                </div>
+                <div data-scroll="heading" class="split_main_heading">
+                  <h2 class="g_heading u-text-style-h2 is-heading-h1">Base técnica sólida em desenvolvimento de sistemas, dados e processos</h2>
+                </div>
+              </div>
+
+              <div data-scroll="fade-up" class="split_main_bottom u-vflex-stretch-top u-gap-main">
+                <div class="split_main_description">
+                  <div class="g_description u-text-style-main richtext">
+                    <p>Sou estudante de Ciência da Computação no <strong>IFCE – Campus Iguatu</strong>, onde também concluí o curso Técnico em Informática Integrado ao Ensino Médio e a formação complementar <strong>Full Stack Developer (Programa Geração Tech 4.0)</strong>. Minha formação une fundamentos sólidos de lógica, modelagem de dados, redes e arquitetura de sistemas.</p>
+                    <p>Atuo no desenvolvimento de aplicações web e mobile utilizando <strong>PHP, TypeScript, JavaScript, Python, Angular e Flutter</strong>, além de manipulação de APIs, bancos de dados relacionais (SQL/PostgreSQL), análise de dados com Power BI e Excel, e levantamento de requisitos com foco na qualidade das entregas e versionamento colaborativo em Git/GitHub.</p>
+                  </div>
+                </div>
+
+                <div class="split_main_cta">
+                  <a href="#stack" class="btn_main_wrap link-block">
+                    <span class="btn_main_inner">
+                      <span class="btn_main_clip">
+                        <span class="btn_main_text">Ver stack técnica</span>
+                        <span aria-hidden="true" class="btn_main_text is-hover">Ver stack técnica</span>
+                      </span>
+                    </span>
+                    <span class="btn_main_secondary" aria-hidden="true">
+                      <span class="btn_main_icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                          <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                          <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                        </svg>
+                      </span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="g_section_padding is-pad-main"></div>
+      </section>
+
+      <!-- ===================================================================
+           SEÇÃO 4: 3 PILARES DA STACK TÉCNICA (Fiel aos 3 Cards do Vídeo)
+           =================================================================== -->
+      <section id="stack" class="u-section">
+        <div class="g_section_padding is-pad-large"></div>
+        <div class="u-container">
+          <div class="layout_vertical_wrap">
+            <div class="heading_wrap">
+              <div data-scroll="fade-left" class="eyebrow_wrap">
+                <span class="eyebrow_marker" aria-hidden="true"></span>
+                <span class="g_eyebrow_text">Stack &amp; Competências</span>
+              </div>
+              <div class="heading_title u-text-wrap-pretty">
+                <div data-scroll="heading" class="heading_heading">
+                  <h2 class="g_heading u-text-style-h2 is-heading-h1">Tecnologias, dados e práticas aplicadas nos projetos</h2>
+                </div>
+              </div>
+            </div>
+
+            <div class="layout_vertical_grid u-grid">
+              <!-- Pilar 1: Desenvolvimento Web & Mobile -->
+              <article id="stack-web" data-card="wrap" class="card_service_wrap">
+                <div class="card_service_visual">
+                  <!-- TODO: Inserir imagem [ilustração/foto de desenvolvimento web e mobile — dimensão recomendada: 888x666px] -->
+                  <div class="img_placeholder" data-card="image" role="img" aria-label="Banner ilustrativo de Desenvolvimento Web e Mobile">
+                    <div class="placeholder_top">
+                      <span class="placeholder_chip">01 · ENGENHARIA</span>
+                      <span class="placeholder_chip">888×666</span>
+                    </div>
+                    <div class="placeholder_center">
+                      <div class="placeholder_icon_box" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="16 18 22 12 16 6"></polyline>
+                          <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                      </div>
+                      <div class="placeholder_hint">Web Full Stack &amp; Apps Multiplataforma</div>
+                    </div>
+                  </div>
+                  <a href="#projetos" class="card_main_arrow" aria-label="Ver projetos de Web e Mobile">
+                    <span class="card_main_icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                        <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                        <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+                <div class="card_image_content">
+                  <h3 class="g_heading u-text-style-h2 is-heading-h5">Desenvolvimento Web &amp; Mobile</h3>
+                  <ul class="skill_detail_list">
+                    <li>
+                      <span class="skill_detail_name">PHP, TypeScript &amp; JavaScript</span>
+                      <span class="skill_detail_desc">Aplicações web tipadas, CRUDs e DOM dinâmico</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">Angular &amp; HTML5 / CSS3</span>
+                      <span class="skill_detail_desc">Interfaces responsivas e componentização</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">Flutter &amp; Dart</span>
+                      <span class="skill_detail_desc">Apps multiplataforma e controle de estado</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">Python</span>
+                      <span class="skill_detail_desc">Lógica de programação, scripts e manipulação de dados</span>
+                    </li>
+                  </ul>
+                </div>
+                <div data-card="line" class="card_service_line" aria-hidden="true"></div>
+              </article>
+
+              <!-- Pilar 2: Backend, Dados & Análise -->
+              <article id="stack-dados" data-card="wrap" class="card_service_wrap">
+                <div class="card_service_visual">
+                  <!-- TODO: Inserir imagem [ilustração/foto de modelagem SQL, banco de dados e dashboards — dimensão recomendada: 888x666px] -->
+                  <div class="img_placeholder" data-card="image" role="img" aria-label="Banner ilustrativo de Backend, Dados e Análise">
+                    <div class="placeholder_top">
+                      <span class="placeholder_chip">02 · DADOS &amp; API</span>
+                      <span class="placeholder_chip">888×666</span>
+                    </div>
+                    <div class="placeholder_center">
+                      <div class="placeholder_icon_box" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                          <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                          <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                          <path d="M3 12a9 3 0 0 0 18 0"></path>
+                        </svg>
+                      </div>
+                      <div class="placeholder_hint">Bancos Relacionais, APIs REST &amp; BI</div>
+                    </div>
+                  </div>
+                  <a href="#projetos" class="card_main_arrow" aria-label="Ver projetos de Dados e Backend">
+                    <span class="card_main_icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                        <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                        <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+                <div class="card_image_content">
+                  <h3 class="g_heading u-text-style-h2 is-heading-h5">Backend, Dados &amp; Análise</h3>
+                  <ul class="skill_detail_list">
+                    <li>
+                      <span class="skill_detail_name">SQL &amp; PostgreSQL</span>
+                      <span class="skill_detail_desc">Modelagem, administração e bancos relacionais</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">APIs RESTful</span>
+                      <span class="skill_detail_desc">Consumo, integração e tratamento de requisições</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">Power BI &amp; Excel Analítico</span>
+                      <span class="skill_detail_desc">Dashboards, consolidação e análise de dados</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">SQLite &amp; Supabase</span>
+                      <span class="skill_detail_desc">Persistência local e backend relacional</span>
+                    </li>
+                  </ul>
+                </div>
+                <div data-card="line" class="card_service_line" aria-hidden="true"></div>
+              </article>
+
+              <!-- Pilar 3: Análise, Gestão & Ferramentas -->
+              <article id="stack-gestao" data-card="wrap" class="card_service_wrap">
+                <div class="card_service_visual">
+                  <!-- TODO: Inserir imagem [ilustração/foto de versionamento Git, fluxo de equipe e Linux — dimensão recomendada: 888x666px] -->
+                  <div class="img_placeholder" data-card="image" role="img" aria-label="Banner ilustrativo de Análise, Gestão e Ferramentas">
+                    <div class="placeholder_top">
+                      <span class="placeholder_chip">03 · PROCESSOS</span>
+                      <span class="placeholder_chip">888×666</span>
+                    </div>
+                    <div class="placeholder_center">
+                      <div class="placeholder_icon_box" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                          <circle cx="18" cy="18" r="3"></circle>
+                          <circle cx="6" cy="6" r="3"></circle>
+                          <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                          <line x1="6" y1="9" x2="6" y2="21"></line>
+                        </svg>
+                      </div>
+                      <div class="placeholder_hint">Git Flow, Requisitos &amp; Sistemas Linux</div>
+                    </div>
+                  </div>
+                  <a href="#experiencia" class="card_main_arrow" aria-label="Ver experiência em liderança e gestão">
+                    <span class="card_main_icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                        <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                        <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+                <div class="card_image_content">
+                  <h3 class="g_heading u-text-style-h2 is-heading-h5">Análise, Gestão &amp; Ferramentas</h3>
+                  <ul class="skill_detail_list">
+                    <li>
+                      <span class="skill_detail_name">Git &amp; GitHub Colaborativo</span>
+                      <span class="skill_detail_desc">Branches, pull requests, merges e code review</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">Análise &amp; Requisitos</span>
+                      <span class="skill_detail_desc">Especificação funcional e divisão por escopo</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">Linux &amp; Infraestrutura</span>
+                      <span class="skill_detail_desc">Terminal, particionamento e suporte técnico</span>
+                    </li>
+                    <li>
+                      <span class="skill_detail_name">Inglês Técnico (B1)</span>
+                      <span class="skill_detail_desc">Leitura de documentações de APIs e arquitetura</span>
+                    </li>
+                  </ul>
+                </div>
+                <div data-card="line" class="card_service_line" aria-hidden="true"></div>
+              </article>
+            </div>
+
+            <!-- Competências Complementares Preservadas -->
+            <div data-scroll="fade-up" class="stack_also_bar">
+              <span class="stack_also_label">Também:</span>
+              <span class="stack_also_chip">Java (Spring Boot)</span>
+              <span class="stack_also_chip">C</span>
+              <span class="stack_also_chip">Pandas</span>
+              <span class="stack_also_chip">NumPy</span>
+              <span class="stack_also_chip">Espanhol (A2)</span>
+              <span class="stack_also_chip">Resolução analítica de problemas</span>
+              <span class="stack_also_chip">Liderança colaborativa</span>
+            </div>
+          </div>
+        </div>
+        <div class="g_section_padding is-pad-large"></div>
+      </section>
+
+      <!-- ===================================================================
+           SEÇÃO 5: CALLOUT ESCURO EM DESTAQUE (Liderança Técnica — Frame 00:06)
+           =================================================================== -->
+      <section class="u-section" aria-label="Destaque em Liderança Técnica">
+        <div class="g_section_padding is-pad-small"></div>
+        <div class="u-container">
+          <div class="callout_row_wrap u-grid">
+            <div class="callout_row_visual">
+              <div class="callout_row_image">
+                <!-- TODO: Inserir imagem [print do repositório Operadores_Python, gráfico de commits/PRs ou foto da equipe de extensão — dimensão recomendada: 1000x750px] -->
+                <div class="img_placeholder" data-scroll="image" role="img" aria-label="Preview ilustrativo do projeto de liderança Operadores_Python">
+                  <div class="placeholder_top">
+                    <span class="placeholder_chip">LÍDER DA ATIVIDADE</span>
+                    <span class="placeholder_chip">BCC 2026.1</span>
+                  </div>
+                  <div class="placeholder_center">
+                    <div class="placeholder_icon_box" aria-hidden="true">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                      </svg>
+                    </div>
+                    <div class="placeholder_title">Operadores_Python</div>
+                    <div class="placeholder_hint">Gestão de equipe · Branches · Pull Requests · Code Review</div>
+                  </div>
+                  <div class="placeholder_wireframe" aria-hidden="true">
+                    <div class="wire_bar is-accent"></div>
+                    <div class="wire_bar is-wide"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="callout_row_content">
+              <div class="callout_row_top u-vflex-stretch-top u-gap-medium">
+                <div data-scroll="fade-left" class="callout_row_eyebrow">
+                  <div class="eyebrow_wrap">
+                    <span class="eyebrow_marker" aria-hidden="true"></span>
+                    <span class="g_eyebrow_text">Destaque em Liderança &amp; Extensão · 06/2026</span>
+                  </div>
+                </div>
+                <div data-scroll="heading" class="callout_row_heading">
+                  <h2 class="g_heading u-text-style-h2 is-heading-h1">Liderança técnica no projeto Operadores_Python</h2>
+                </div>
+                <div data-scroll="fade-up" class="callout_row_description">
+                  <div class="g_description u-text-style-main richtext">
+                    <p>No Projeto de Extensão de Lógica de Programação (BCC 2026.1), atuei como líder da atividade dedicada a operadores aritméticos, relacionais e lógicos em Python — gerenciando funções da equipe, divisão de tarefas por escopo, fluxo colaborativo de branches/pull requests e revisão de código antes da integração final.</p>
+                  </div>
+                </div>
+                <div data-scroll="fade-up" class="callout_highlights">
+                  <span class="callout_pill">Python</span>
+                  <span class="callout_pill">Gestão de Equipe</span>
+                  <span class="callout_pill">Branches &amp; Pull Requests</span>
+                  <span class="callout_pill">Code Review</span>
+                </div>
+              </div>
+
+              <div data-scroll="fade-up" class="callout_row_cta">
+                <a href="https://github.com/pedrovinicius-dias/Operadores_Python" target="_blank" rel="noopener noreferrer" class="btn_main_wrap link-block">
+                  <span class="btn_main_inner">
+                    <span class="btn_main_clip">
+                      <span class="btn_main_text">Explorar repositório</span>
+                      <span aria-hidden="true" class="btn_main_text is-hover">Explorar repositório</span>
+                    </span>
+                  </span>
+                  <span class="btn_main_secondary" aria-hidden="true">
+                    <span class="btn_main_icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                        <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                        <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                      </svg>
+                    </span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="g_section_padding is-pad-xl"></div>
+      </section>
+
+      <!-- ===================================================================
+           SEÇÃO 6: PROJETOS EM DESTAQUE (Grid Editorial Lavanda — Frames 00:07–00:08)
+           =================================================================== -->
+      <section id="projetos" class="u-section is-cases-alt">
+        <div class="g_section_padding is-pad-xl"></div>
+        <div class="u-container">
+          <div class="layout_vertical_wrap">
+            <div class="heading_wrap is-heading-center">
+              <div class="heading_title is-heading-center u-text-wrap-pretty">
+                <div data-scroll="fade-left" class="heading_eyebrow">
+                  <div class="eyebrow_wrap">
+                    <span class="eyebrow_marker" aria-hidden="true"></span>
+                    <span class="g_eyebrow_text">Portfólio de Projetos</span>
+                  </div>
+                </div>
+                <div data-scroll="heading" class="heading_heading">
+                  <h2 class="g_heading u-text-style-h2 is-heading-h1">Código limpo, arquitetura e entregas reais</h2>
+                </div>
+              </div>
+
+              <!-- Filtros interativos de categoria -->
+              <div class="projects_filter_bar" role="tablist" aria-label="Filtrar projetos por categoria">
+                <button type="button" class="filter_pill is-active" data-filter="all" role="tab" aria-selected="true">Todos (5)</button>
+                <button type="button" class="filter_pill" data-filter="web" role="tab" aria-selected="false">Web &amp; APIs</button>
+                <button type="button" class="filter_pill" data-filter="frontend" role="tab" aria-selected="false">Frontend UX/UI</button>
+                <button type="button" class="filter_pill" data-filter="python" role="tab" aria-selected="false">Python &amp; Liderança</button>
+                <button type="button" class="filter_pill" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
+              </div>
+            </div>
+
+            <div class="cms_grid_wrap">
+              <div role="list" class="cms_grid_list u-grid">
+                <!-- Projeto 1: CRUD-php-veiculos -->
+                <div role="listitem" class="cms_grid_item" data-category="web">
+                  <article data-card="wrap" class="card_case_wrap">
+                    <div class="card_case_visual">
+                      <div class="card_case_image">
+                        <!-- TODO: Inserir imagem [screenshot da interface do CRUD-php-veiculos — dimensão recomendada: 1280x800px, proporção 16:10] -->
+                        <div class="img_placeholder" data-card="image" role="img" aria-label="Preview do projeto CRUD-php-veiculos">
+                          <div class="placeholder_top">
+                            <span class="placeholder_chip">PHP · SQL</span>
+                            <span class="placeholder_chip">16 : 10</span>
+                          </div>
+                          <div class="placeholder_center">
+                            <div class="placeholder_icon_box" aria-hidden="true">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                                <path d="M3 9h18"></path>
+                                <path d="M9 21V9"></path>
+                              </svg>
+                            </div>
+                            <div class="placeholder_hint">Preview CRUD de Veículos · 1280×800px</div>
+                          </div>
+                        </div>
+                        <a href="https://github.com/pedrovinicius-dias/CRUD-php-veiculos" target="_blank" rel="noopener noreferrer" class="card_main_arrow" aria-label="Abrir CRUD-php-veiculos no GitHub">
+                          <span class="card_main_icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="card_case_content">
+                      <div class="card_main_content u-text-wrap-pretty">
+                        <div class="card_main_details">
+                          <div class="tag_main_wrap">
+                            <span class="tag_main_text">Web · PHP &amp; Banco Relacional</span>
+                          </div>
+                          <span class="card_project_date">11/2026</span>
+                        </div>
+                        <h3 class="card_main_heading u-text-style-h5">CRUD-php-veiculos</h3>
+                        <p class="card_project_pitch">Gerenciamento de marcas e modelos com regras de negócio.</p>
+                        <p class="card_project_desc">Sistema web desenvolvido em PHP para gerenciamento completo de marcas e modelos de veículos, atendendo a especificações funcionais e regras de negócio definidas, com operações de cadastro, listagem, edição e exclusão.</p>
+                        <div class="card_project_stack">
+                          <span class="card_tech_chip">PHP</span>
+                          <span class="card_tech_chip">SQL</span>
+                          <span class="card_tech_chip">CRUD</span>
+                          <span class="card_tech_chip">Regras de Negócio</span>
+                        </div>
+                      </div>
+                      <div class="card_case_cta">
+                        <a href="https://github.com/pedrovinicius-dias/CRUD-php-veiculos" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-tertiary link-block">
+                          <span class="btn_main_inner is-btn-tertiary">
+                            <span class="btn_main_clip">
+                              <span class="btn_main_text">Ver código no GitHub</span>
+                              <span aria-hidden="true" class="btn_main_text is-hover">Ver código no GitHub</span>
+                            </span>
+                          </span>
+                          <span class="btn_main_secondary is-btn-tertiary" aria-hidden="true">
+                            <span class="btn_main_icon is-btn-tertiary">
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div data-card="line" class="card_blog_line" aria-hidden="true"></div>
+                  </article>
+                </div>
+
+                <!-- Projeto 2: aidenfitness-frontend -->
+                <div role="listitem" class="cms_grid_item" data-category="frontend">
+                  <article data-card="wrap" class="card_case_wrap">
+                    <div class="card_case_visual">
+                      <div class="card_case_image">
+                        <!-- TODO: Inserir imagem [screenshot do mockup aidenfitness-frontend — dimensão recomendada: 1280x800px, proporção 16:10] -->
+                        <div class="img_placeholder is-light-theme" data-card="image" role="img" aria-label="Preview do projeto aidenfitness-frontend">
+                          <div class="placeholder_top">
+                            <span class="placeholder_chip">HTML5 · CSS3 · JS</span>
+                            <span class="placeholder_chip">16 : 10</span>
+                          </div>
+                          <div class="placeholder_center">
+                            <div class="placeholder_icon_box" aria-hidden="true">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="14" x="3" y="3" rx="2"></rect>
+                                <path d="M8 21h8"></path>
+                                <path d="M12 17v4"></path>
+                              </svg>
+                            </div>
+                            <div class="placeholder_hint">Preview Plataforma Fitness UX/UI · 1280×800px</div>
+                          </div>
+                        </div>
+                        <a href="https://github.com/pedrovinicius-dias/aidenfitness-frontend" target="_blank" rel="noopener noreferrer" class="card_main_arrow" aria-label="Abrir aidenfitness-frontend no GitHub">
+                          <span class="card_main_icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="card_case_content">
+                      <div class="card_main_content u-text-wrap-pretty">
+                        <div class="card_main_details">
+                          <div class="tag_main_wrap">
+                            <span class="tag_main_text">Frontend · HTML5, CSS3 &amp; JS</span>
+                          </div>
+                          <span class="card_project_date">11/2025</span>
+                        </div>
+                        <h3 class="card_main_heading u-text-style-h5">aidenfitness-frontend</h3>
+                        <p class="card_project_pitch">Protótipo de plataforma fitness moderna com foco em UX/UI.</p>
+                        <p class="card_project_desc">Planejamento de arquitetura de informação e prototipagem de interface interativa unindo interação comunitária e catálogo de produtos. Desenvolvido com HTML5 semântico, CSS3 responsivo e JavaScript para manipulação dinâmica do DOM.</p>
+                        <div class="card_project_stack">
+                          <span class="card_tech_chip">HTML5</span>
+                          <span class="card_tech_chip">CSS3</span>
+                          <span class="card_tech_chip">JavaScript</span>
+                          <span class="card_tech_chip">UX/UI</span>
+                        </div>
+                      </div>
+                      <div class="card_case_cta">
+                        <a href="https://github.com/pedrovinicius-dias/aidenfitness-frontend" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-tertiary link-block">
+                          <span class="btn_main_inner is-btn-tertiary">
+                            <span class="btn_main_clip">
+                              <span class="btn_main_text">Ver código no GitHub</span>
+                              <span aria-hidden="true" class="btn_main_text is-hover">Ver código no GitHub</span>
+                            </span>
+                          </span>
+                          <span class="btn_main_secondary is-btn-tertiary" aria-hidden="true">
+                            <span class="btn_main_icon is-btn-tertiary">
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div data-card="line" class="card_blog_line" aria-hidden="true"></div>
+                  </article>
+                </div>
+
+                <!-- Projeto 3: Operadores_Python -->
+                <div role="listitem" class="cms_grid_item" data-category="python">
+                  <article data-card="wrap" class="card_case_wrap">
+                    <div class="card_case_visual">
+                      <div class="card_case_image">
+                        <!-- TODO: Inserir imagem [screenshot do repositório Operadores_Python ou fluxo de PRs — dimensão recomendada: 1280x800px, proporção 16:10] -->
+                        <div class="img_placeholder" data-card="image" role="img" aria-label="Preview do projeto Operadores_Python">
+                          <div class="placeholder_top">
+                            <span class="placeholder_chip">PYTHON · LÍDER</span>
+                            <span class="placeholder_chip">16 : 10</span>
+                          </div>
+                          <div class="placeholder_center">
+                            <div class="placeholder_icon_box" aria-hidden="true">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="18" cy="18" r="3"></circle>
+                                <circle cx="6" cy="6" r="3"></circle>
+                                <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                                <line x1="6" y1="9" x2="6" y2="21"></line>
+                              </svg>
+                            </div>
+                            <div class="placeholder_hint">Projeto de Extensão &amp; Code Review · 1280×800px</div>
+                          </div>
+                        </div>
+                        <a href="https://github.com/pedrovinicius-dias/Operadores_Python" target="_blank" rel="noopener noreferrer" class="card_main_arrow" aria-label="Abrir Operadores_Python no GitHub">
+                          <span class="card_main_icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="card_case_content">
+                      <div class="card_main_content u-text-wrap-pretty">
+                        <div class="card_main_details">
+                          <div class="tag_main_wrap">
+                            <span class="tag_main_text">Python · Liderança &amp; Extensão</span>
+                          </div>
+                          <span class="card_project_date">06/2026</span>
+                        </div>
+                        <h3 class="card_main_heading u-text-style-h5">Operadores_Python</h3>
+                        <p class="card_project_pitch">Liderança de equipe, gestão de fluxo Git e ensino de Python.</p>
+                        <p class="card_project_desc">Projeto de extensão de Lógica de Programação (BCC 2026.1) dedicado a operadores aritméticos, relacionais e lógicos em Python. Atuei como líder da atividade, gerenciando funções da equipe, divisão de tarefas, fluxo de branches/pull requests e revisão de código.</p>
+                        <div class="card_project_stack">
+                          <span class="card_tech_chip">Python</span>
+                          <span class="card_tech_chip">Liderança</span>
+                          <span class="card_tech_chip">Git &amp; GitHub</span>
+                          <span class="card_tech_chip">Code Review</span>
+                        </div>
+                      </div>
+                      <div class="card_case_cta">
+                        <a href="https://github.com/pedrovinicius-dias/Operadores_Python" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-tertiary link-block">
+                          <span class="btn_main_inner is-btn-tertiary">
+                            <span class="btn_main_clip">
+                              <span class="btn_main_text">Ver código no GitHub</span>
+                              <span aria-hidden="true" class="btn_main_text is-hover">Ver código no GitHub</span>
+                            </span>
+                          </span>
+                          <span class="btn_main_secondary is-btn-tertiary" aria-hidden="true">
+                            <span class="btn_main_icon is-btn-tertiary">
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div data-card="line" class="card_blog_line" aria-hidden="true"></div>
+                  </article>
+                </div>
+
+                <!-- Projeto 4: dnd_sheet_app -->
+                <div role="listitem" class="cms_grid_item" data-category="mobile">
+                  <article data-card="wrap" class="card_case_wrap">
+                    <div class="card_case_visual">
+                      <div class="card_case_image">
+                        <!-- TODO: Inserir imagem [mockup de telas mobile do app Flutter dnd_sheet_app — dimensão recomendada: 1280x800px, proporção 16:10] -->
+                        <div class="img_placeholder" data-card="image" role="img" aria-label="Preview do aplicativo mobile dnd_sheet_app">
+                          <div class="placeholder_top">
+                            <span class="placeholder_chip">FLUTTER · DART</span>
+                            <span class="placeholder_chip">16 : 10</span>
+                          </div>
+                          <div class="placeholder_center">
+                            <div class="placeholder_icon_box" aria-hidden="true">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="12" height="20" x="6" y="2" rx="2"></rect>
+                                <path d="M12 18h.01"></path>
+                              </svg>
+                            </div>
+                            <div class="placeholder_hint">Mockup Mobile RPG Sheet App · 1280×800px</div>
+                          </div>
+                        </div>
+                        <a href="https://github.com/pedrovinicius-dias/dnd_sheet_app" target="_blank" rel="noopener noreferrer" class="card_main_arrow" aria-label="Abrir dnd_sheet_app no GitHub">
+                          <span class="card_main_icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="card_case_content">
+                      <div class="card_main_content u-text-wrap-pretty">
+                        <div class="card_main_details">
+                          <div class="tag_main_wrap">
+                            <span class="tag_main_text">Mobile · Flutter &amp; Dart</span>
+                          </div>
+                          <span class="card_project_date">03/2026</span>
+                        </div>
+                        <h3 class="card_main_heading u-text-style-h5">dnd_sheet_app</h3>
+                        <p class="card_project_pitch">Fichas de RPG multiplataforma com cálculo automático.</p>
+                        <p class="card_project_desc">Aplicativo mobile para persistência, cálculo automático de atributos e regras dinâmicas de sistemas de RPG. Desenvolvido com componentização modular, controle de estado e pipeline automatizada de releases em APK no GitHub.</p>
+                        <div class="card_project_stack">
+                          <span class="card_tech_chip">Flutter</span>
+                          <span class="card_tech_chip">Dart</span>
+                          <span class="card_tech_chip">State Management</span>
+                          <span class="card_tech_chip">GitHub Releases</span>
+                        </div>
+                      </div>
+                      <div class="card_case_cta">
+                        <a href="https://github.com/pedrovinicius-dias/dnd_sheet_app" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-tertiary link-block">
+                          <span class="btn_main_inner is-btn-tertiary">
+                            <span class="btn_main_clip">
+                              <span class="btn_main_text">Ver código no GitHub</span>
+                              <span aria-hidden="true" class="btn_main_text is-hover">Ver código no GitHub</span>
+                            </span>
+                          </span>
+                          <span class="btn_main_secondary is-btn-tertiary" aria-hidden="true">
+                            <span class="btn_main_icon is-btn-tertiary">
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div data-card="line" class="card_blog_line" aria-hidden="true"></div>
+                  </article>
+                </div>
+
+                <!-- Projeto 5: buscador_cep -->
+                <div role="listitem" class="cms_grid_item" data-category="web">
+                  <article data-card="wrap" class="card_case_wrap">
+                    <div class="card_case_visual">
+                      <div class="card_case_image">
+                        <!-- TODO: Inserir imagem [screenshot da interface do buscador_cep — dimensão recomendada: 1280x800px, proporção 16:10] -->
+                        <div class="img_placeholder is-light-theme" data-card="image" role="img" aria-label="Preview da aplicação buscador_cep">
+                          <div class="placeholder_top">
+                            <span class="placeholder_chip">TYPESCRIPT · API</span>
+                            <span class="placeholder_chip">16 : 10</span>
+                          </div>
+                          <div class="placeholder_center">
+                            <div class="placeholder_icon_box" aria-hidden="true">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                              </svg>
+                            </div>
+                            <div class="placeholder_hint">Preview Buscador de CEP · 1280×800px</div>
+                          </div>
+                        </div>
+                        <a href="https://github.com/pedrovinicius-dias/buscador_cep" target="_blank" rel="noopener noreferrer" class="card_main_arrow" aria-label="Abrir buscador_cep no GitHub">
+                          <span class="card_main_icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" class="card_main_svg is-hover">
+                              <path d="M30.9376 10V26.25C30.9376 26.7678 30.5179 27.1875 30.0001 27.1875C29.4823 27.1875 29.0626 26.7678 29.0626 26.25V12.2625L10.6626 30.6625C10.2965 31.0286 9.70366 31.0286 9.33755 30.6625C8.97145 30.2964 8.97145 29.7036 9.33755 29.3375L27.7376 10.9375H13.7501C13.2323 10.9375 12.8126 10.5178 12.8126 10C12.8126 9.48223 13.2323 9.0625 13.7501 9.0625H30.0001C30.5179 9.0625 30.9376 9.48223 30.9376 10Z" fill="currentColor"></path>
+                            </svg>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="card_case_content">
+                      <div class="card_main_content u-text-wrap-pretty">
+                        <div class="card_main_details">
+                          <div class="tag_main_wrap">
+                            <span class="tag_main_text">Web · TypeScript &amp; APIs</span>
+                          </div>
+                          <span class="card_project_date">2026</span>
+                        </div>
+                        <h3 class="card_main_heading u-text-style-h5">buscador_cep</h3>
+                        <p class="card_project_pitch">Consulta de endereços em tempo real via CEP.</p>
+                        <p class="card_project_desc">Aplicação em TypeScript para consulta de dados de endereço a partir do CEP, integrando APIs externas de geolocalização com tipagem estática rigorosa e tratamento robusto de erros de requisição.</p>
+                        <div class="card_project_stack">
+                          <span class="card_tech_chip">TypeScript</span>
+                          <span class="card_tech_chip">APIs RESTful</span>
+                          <span class="card_tech_chip">Geolocation</span>
+                          <span class="card_tech_chip">Error Handling</span>
+                        </div>
+                      </div>
+                      <div class="card_case_cta">
+                        <a href="https://github.com/pedrovinicius-dias/buscador_cep" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-tertiary link-block">
+                          <span class="btn_main_inner is-btn-tertiary">
+                            <span class="btn_main_clip">
+                              <span class="btn_main_text">Ver código no GitHub</span>
+                              <span aria-hidden="true" class="btn_main_text is-hover">Ver código no GitHub</span>
+                            </span>
+                          </span>
+                          <span class="btn_main_secondary is-btn-tertiary" aria-hidden="true">
+                            <span class="btn_main_icon is-btn-tertiary">
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                                <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div data-card="line" class="card_blog_line" aria-hidden="true"></div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="u-hflex-center-center">
+              <a href="https://github.com/pedrovinicius-dias" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-secondary link-block">
+                <span class="btn_main_inner is-btn-secondary">
+                  <span class="btn_main_clip">
+                    <span class="btn_main_text">Ver todos os repositórios no GitHub</span>
+                    <span aria-hidden="true" class="btn_main_text is-hover">Ver todos os repositórios no GitHub</span>
+                  </span>
+                </span>
+                <span class="btn_main_secondary is-btn-secondary" aria-hidden="true">
+                  <span class="btn_main_icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                      <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                      <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                    </svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="g_section_padding is-pad-large"></div>
+      </section>
+
+      <!-- ===================================================================
+           SEÇÃO 7: CARROSSEL EDITORIAL DE EXPERIÊNCIA & LIDERANÇA (Frame 00:09)
+           =================================================================== -->
+      <section id="experiencia" class="u-section is-testimonials-alt" aria-label="Experiência e Liderança Técnica">
+        <div class="g_section_padding is-pad-large"></div>
+        <div class="u-container">
+          <div class="testimonials_slider_wrap">
+            <div class="heading_wrap is-heading-center">
+              <div class="eyebrow_wrap">
+                <span class="eyebrow_marker" aria-hidden="true"></span>
+                <span class="g_eyebrow_text">Experiência e Liderança Técnica</span>
+              </div>
+            </div>
+
+            <!-- Navegação direta por abas de experiência -->
+            <div class="slider_tabs_nav" role="tablist" aria-label="Selecionar experiência">
+              <button type="button" class="slider_tab_btn is-active" data-slide-to="0" role="tab" aria-selected="true">01 · FLISoL 2026</button>
+              <button type="button" class="slider_tab_btn" data-slide-to="1" role="tab" aria-selected="false">02 · Versionamento Git</button>
+              <button type="button" class="slider_tab_btn" data-slide-to="2" role="tab" aria-selected="false">03 · Monitoria IFCE</button>
+            </div>
+
+            <div class="testimonials_slider_slider slider" role="region" aria-roledescription="carrossel" aria-label="Experiências práticas">
+              <div class="testimonials_slider_mask slider-mask" id="experiencia-slides">
+                <!-- Slide 1: FLISoL 2026 -->
+                <div class="testimonials_slider_slide slide is-active" role="group" aria-label="1 de 3">
+                  <div class="card_testimonial_wrap u-vflex-stretch-top u-gap-large">
+                    <p class="card_testimonial_quote u-text-style-h4 u-text-wrap-balance">
+                      “Coordenação da equipe técnica de instalação, configuração de drivers e particionamento de sistemas operacionais livres no FLISoL 2026.”
+                    </p>
+                    <ul class="exp_points_grid">
+                      <li>Coordenação da equipe técnica de instalação, configuração de drivers e particionamento de sistemas operacionais livres (distribuições Linux).</li>
+                      <li>Coautoria do relatório oficial de extensão do evento e atendimento direto a usuários para resolução de incompatibilidades de hardware e rede.</li>
+                    </ul>
+                    <div class="card_testimonial_bottom u-hflex-center-center u-gap-medium">
+                      <!-- TODO: Inserir imagem [foto/avatar da equipe FLISoL 2026 — dimensão recomendada: 200x200px] -->
+                      <div class="card_testimonial_photo" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="4 17 10 11 4 5"></polyline>
+                          <line x1="12" y1="19" x2="20" y2="19"></line>
+                        </svg>
+                      </div>
+                      <div class="card_testimonial_attribution u-vflex-stretch-top">
+                        <div class="u-text-style-main u-weight-medium">Líder da Equipe de Instalação e Suporte Técnico – FLISoL 2026</div>
+                        <p class="card_testimonial_title">IFCE – Campus Iguatu · 04/2026 – 05/2026</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 2: Simulação de Versionamento Colaborativo -->
+                <div class="testimonials_slider_slide slide" role="group" aria-label="2 de 3" aria-hidden="true">
+                  <div class="card_testimonial_wrap u-vflex-stretch-top u-gap-large">
+                    <p class="card_testimonial_quote u-text-style-h4 u-text-wrap-balance">
+                      “Liderança técnica na coordenação de equipe para desenvolvimento colaborativo, desenho de fluxo Git e mediação de conflitos de código.”
+                    </p>
+                    <ul class="exp_points_grid">
+                      <li>Atuação como líder técnico na coordenação de equipe para desenvolvimento colaborativo e controle de versão.</li>
+                      <li>Desenho do fluxo de trabalho (branches, pull requests e merges), mediação de conflitos de código, revisão técnica e organização da divisão de tarefas.</li>
+                    </ul>
+                    <div class="card_testimonial_bottom u-hflex-center-center u-gap-medium">
+                      <!-- TODO: Inserir imagem [foto/avatar da atividade de versionamento Git — dimensão recomendada: 200x200px] -->
+                      <div class="card_testimonial_photo" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                          <circle cx="18" cy="18" r="3"></circle>
+                          <circle cx="6" cy="6" r="3"></circle>
+                          <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                          <line x1="6" y1="9" x2="6" y2="21"></line>
+                        </svg>
+                      </div>
+                      <div class="card_testimonial_attribution u-vflex-stretch-top">
+                        <div class="u-text-style-main u-weight-medium">Simulação de Versionamento Colaborativo — Líder do Projeto</div>
+                        <p class="card_testimonial_title">Projeto Acadêmico / Git &amp; GitHub · 2025 – 2026</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 3: Monitor de Laboratório de Informática -->
+                <div class="testimonials_slider_slide slide" role="group" aria-label="3 de 3" aria-hidden="true">
+                  <div class="card_testimonial_wrap u-vflex-stretch-top u-gap-large">
+                    <p class="card_testimonial_quote u-text-style-h4 u-text-wrap-balance">
+                      “Suporte técnico a alunos e docentes em aulas práticas de programação, manutenção lógica e automação de planilhas institucionais.”
+                    </p>
+                    <ul class="exp_points_grid">
+                      <li>Suporte técnico a alunos e docentes durante aulas práticas de programação e informática.</li>
+                      <li>Manutenção lógica de computadores e automação de planilhas para consolidação de cadastros e relatórios institucionais.</li>
+                    </ul>
+                    <div class="card_testimonial_bottom u-hflex-center-center u-gap-medium">
+                      <!-- TODO: Inserir imagem [foto/avatar do laboratório de informática IFCE — dimensão recomendada: 200x200px] -->
+                      <div class="card_testimonial_photo" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                          <line x1="8" y1="21" x2="16" y2="21"></line>
+                          <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                      </div>
+                      <div class="card_testimonial_attribution u-vflex-stretch-top">
+                        <div class="u-text-style-main u-weight-medium">Monitor de Laboratório de Informática</div>
+                        <p class="card_testimonial_title">IFCE – Campus Iguatu · 2024 – 2025</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Setas desktop -->
+              <button type="button" class="testimonials_slider_arrow is-prev" data-slide-prev aria-controls="experiencia-slides" aria-label="Experiência anterior">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="u-arrow-icon" aria-hidden="true">
+                  <path d="M3.3525 12.3971L10.1025 19.1471C10.3222 19.3668 10.6778 19.3668 10.8975 19.1471C11.1172 18.9275 11.1172 18.5718 10.8975 18.3521L5.10844 12.5621H20.25C20.5607 12.5621 20.8125 12.3103 20.8125 11.9996C20.8125 11.689 20.5607 11.4371 20.25 11.4371H5.10844L10.8975 5.64714C11.1172 5.42747 11.1172 5.07181 10.8975 4.85214C10.6778 4.63247 10.3222 4.63247 10.1025 4.85214L3.3525 11.6021C3.13283 11.8218 3.13283 12.1775 3.3525 12.3971Z" fill="currentColor"></path>
+                </svg>
+              </button>
+              <button type="button" class="testimonials_slider_arrow is-next" data-slide-next aria-controls="experiencia-slides" aria-label="Próxima experiência">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="u-arrow-icon" aria-hidden="true">
+                  <path d="M20.6475 12.3971L13.8975 19.1471C13.6778 19.3668 13.3222 19.3668 13.1025 19.1471C12.8828 18.9275 12.8828 18.5718 13.1025 18.3521L18.8916 12.5621H3.75C3.43934 12.5621 3.1875 12.3103 3.1875 11.9996C3.1875 11.689 3.43934 11.4371 3.75 11.4371H18.8916L13.1025 5.64714C12.8828 5.42747 12.8828 5.07181 13.1025 4.85214C13.3222 4.63247 13.6778 4.63247 13.8975 4.85214L20.6475 11.6021C20.8672 11.8218 20.8672 12.1775 20.6475 12.3971Z" fill="currentColor"></path>
+                </svg>
+              </button>
+
+              <!-- Controles mobile -->
+              <div class="slider_mobile_controls">
+                <button type="button" class="testimonials_slider_arrow is-prev" data-slide-prev aria-label="Experiência anterior">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="u-arrow-icon" aria-hidden="true">
+                    <path d="M3.3525 12.3971L10.1025 19.1471C10.3222 19.3668 10.6778 19.3668 10.8975 19.1471C11.1172 18.9275 11.1172 18.5718 10.8975 18.3521L5.10844 12.5621H20.25C20.5607 12.5621 20.8125 12.3103 20.8125 11.9996C20.8125 11.689 20.5607 11.4371 20.25 11.4371H5.10844L10.8975 5.64714C11.1172 5.42747 11.1172 5.07181 10.8975 4.85214C10.6778 4.63247 10.3222 4.63247 10.1025 4.85214L3.3525 11.6021C3.13283 11.8218 3.13283 12.1775 3.3525 12.3971Z" fill="currentColor"></path>
+                  </svg>
+                </button>
+                <span class="slider_counter" id="slider-counter" aria-live="polite">1 / 3</span>
+                <button type="button" class="testimonials_slider_arrow is-next" data-slide-next aria-label="Próxima experiência">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="u-arrow-icon" aria-hidden="true">
+                    <path d="M20.6475 12.3971L13.8975 19.1471C13.6778 19.3668 13.3222 19.3668 13.1025 19.1471C12.8828 18.9275 12.8828 18.5718 13.1025 18.3521L18.8916 12.5621H3.75C3.43934 12.5621 3.1875 12.3103 3.1875 11.9996C3.1875 11.689 3.43934 11.4371 3.75 11.4371H18.8916L13.1025 5.64714C12.8828 5.42747 12.8828 5.07181 13.1025 4.85214C13.3222 4.63247 13.6778 4.63247 13.8975 4.85214L20.6475 11.6021C20.8672 11.8218 20.8672 12.1775 20.6475 12.3971Z" fill="currentColor"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="g_section_padding is-pad-large"></div>
+      </section>
+
+      <!-- ===================================================================
+           SEÇÃO 8: SPLIT INVERTIDO — FORMAÇÃO & CERTIFICAÇÕES (Frames 00:10–00:11)
+           =================================================================== -->
+      <section id="trajetoria" class="u-section is-split-alt">
+        <div class="g_section_padding is-pad-large"></div>
+        <div class="u-container">
+          <div class="split_main_wrap is-flipped">
+            <div class="split_main_visual is-flipped split-visual-cell">
+              <!-- TODO: Inserir imagem [foto acadêmica no IFCE, apresentação técnica ou mosaico dos certificados Cisco — dimensão recomendada: 1080x1350px, proporção 4:5] -->
+              <div class="img_placeholder" data-scroll="image" role="img" aria-label="Espaço reservado para imagem de Formação e Certificações">
+                <div class="placeholder_top">
+                  <span class="placeholder_chip">IFCE · CISCO · CREDLY</span>
+                  <span class="placeholder_chip">4 : 5</span>
+                </div>
+                <div class="placeholder_center">
+                  <div class="placeholder_icon_box" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </div>
+                  <div class="placeholder_title">Formação &amp; Credenciais</div>
+                  <div class="placeholder_hint">Substituir por foto no campus IFCE ou certificados · 1080×1350px</div>
+                </div>
+                <div class="placeholder_wireframe" aria-hidden="true">
+                  <div class="wire_bar is-accent"></div>
+                  <div class="wire_bar is-wide"></div>
+                  <div class="wire_bar is-mid"></div>
+                </div>
+              </div>
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 48" fill="none" class="split_main_mask" aria-hidden="true">
+                <path d="M225 0H0C3.79228 0 6.89047 1.72683 9.01229 4.04322L39.3706 36.369C40.907 38.539 43.4061 39.8298 46.0715 39.8298H216.8C221.329 39.8298 225 43.4877 225 48V0Z" fill="currentColor"></path>
+              </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 48" fill="none" class="split_main_mask is-bottom" aria-hidden="true">
+                <path d="M0 48H224C220.225 48 217.14 46.2732 215.028 43.9568L184.804 11.631C183.275 9.46104 180.787 8.17021 178.133 8.17021H8.16402C3.65515 8.17021 0 4.51228 0 0V48Z" fill="currentColor"></path>
+              </svg>
+            </div>
+
+            <div class="split_main_content is-flipped">
+              <div class="split_main_top u-vflex-stretch-top u-gap-medium">
+                <div data-scroll="fade-left" class="split_main_eyebrow">
+                  <div class="eyebrow_wrap">
+                    <span class="eyebrow_marker" aria-hidden="true"></span>
+                    <span class="g_eyebrow_text">Formação &amp; Certificações</span>
+                  </div>
+                </div>
+                <div data-scroll="heading" class="split_main_heading">
+                  <h2 class="g_heading u-text-style-h2 is-heading-h1">Formação acadêmica e qualificações verificadas</h2>
+                </div>
+              </div>
+
+              <div data-scroll="fade-up" class="split_main_bottom u-vflex-stretch-top u-gap-main">
+                <div class="credentials_list">
+                  <div class="credential_item">
+                    <div class="credential_top">
+                      <h3 class="credential_title">Bacharelado em Ciência da Computação</h3>
+                      <span class="credential_period">02/2026 – 12/2029 (Previsão)</span>
+                    </div>
+                    <p class="credential_org">IFCE – Campus Iguatu (Turno Vespertino)</p>
+                  </div>
+
+                  <div class="credential_item">
+                    <div class="credential_top">
+                      <h3 class="credential_title">Técnico em Informática Integrado ao Ensino Médio</h3>
+                      <span class="credential_period">Concluído em 2025</span>
+                    </div>
+                    <p class="credential_org">IFCE – Campus Iguatu</p>
+                  </div>
+
+                  <div class="credential_item">
+                    <div class="credential_top">
+                      <h3 class="credential_title">Full Stack Developer</h3>
+                      <span class="credential_period">Formação Complementar</span>
+                    </div>
+                    <p class="credential_org">Programa Geração Tech 4.0</p>
+                  </div>
+
+                  <div class="credential_item">
+                    <div class="credential_top">
+                      <h3 class="credential_title">Prompt Like an Engineer (9h)</h3>
+                      <span class="credential_period">2026</span>
+                    </div>
+                    <p class="credential_org">Cisco Networking Academy · Credly: 06777422-20f2-4877-800a-8de7e2bec819</p>
+                    <a href="https://www.credly.com/badges/06777422-20f2-4877-800a-8de7e2bec819" target="_blank" rel="noopener noreferrer" class="credential_link">
+                      <span>Ver certificação digital</span>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7"></path>
+                        <path d="M7 7h10v10"></path>
+                      </svg>
+                    </a>
+                  </div>
+
+                  <div class="credential_item">
+                    <div class="credential_top">
+                      <h3 class="credential_title">Introduction to Cybersecurity (6h)</h3>
+                      <span class="credential_period">2026</span>
+                    </div>
+                    <p class="credential_org">Cisco Networking Academy · Credly: 792b2a64-47b1-449d-bd13-41b86d6991f9</p>
+                    <a href="https://www.credly.com/badges/792b2a64-47b1-449d-bd13-41b86d6991f9" target="_blank" rel="noopener noreferrer" class="credential_link">
+                      <span>Ver certificação digital</span>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7"></path>
+                        <path d="M7 7h10v10"></path>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="g_section_padding is-pad-xl"></div>
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         SEÇÃO 9: FOOTER ESCURO COM CTA + CARTÃO DE CONTATO & LINKS (Frames 00:11–00:12)
+         =================================================================== -->
+    <footer id="contato" class="footer_wrap">
+      <div class="footer_bg" aria-hidden="true"></div>
+
+      <!-- Máscara superior direita (assinatura do modelo) -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 63" fill="none" class="footer_mask" aria-hidden="true">
+        <path d="M315 0H0C3.69958 0 6.72204 1.69085 8.79199 3.95898L42.4082 51.6113C43.9071 53.7361 46.3451 55 48.9453 55H307C311.418 55 315 58.5817 315 63V0Z" fill="currentColor"></path>
+      </svg>
+
+      <div class="footer_cta_wrap">
+        <div class="u-container">
+          <div class="g_section_padding is-pad-large"></div>
+          <div class="footer_cta_layout u-vflex-stretch-top u-gap-extra-large">
+            <div class="footer_cta_text u-vflex-stretch-top u-gap-main">
+              <div data-scroll="heading" class="footer_cta_heading">
+                <h2 class="g_heading u-text-style-h2 is-heading-h1">Vamos conversar sobre estágio ou projetos?</h2>
+              </div>
+              <p class="footer_cta_description">
+                Estou disponível para oportunidades de estágio em desenvolvimento de software, análise de sistemas e dados, além de colaborações em projetos.
+              </p>
+            </div>
+
+            <!-- Cartões diretos com todos os contatos preservados -->
+            <div class="contact_quick_grid">
+              <a href="mailto:diass.pvv@gmail.com" class="contact_quick_card" data-copy-email="diass.pvv@gmail.com">
+                <span class="contact_quick_label">E-mail</span>
+                <span class="contact_quick_val">diass.pvv@gmail.com</span>
+              </a>
+              <a href="https://wa.me/5588994618572" target="_blank" rel="noopener noreferrer" class="contact_quick_card">
+                <span class="contact_quick_label">Telefone / WhatsApp</span>
+                <span class="contact_quick_val">(88) 99461-8572</span>
+              </a>
+              <a href="https://www.linkedin.com/in/pedroviniciusss/" target="_blank" rel="noopener noreferrer" class="contact_quick_card">
+                <span class="contact_quick_label">LinkedIn</span>
+                <span class="contact_quick_val">/in/pedroviniciusss</span>
+              </a>
+              <a href="https://github.com/pedrovinicius-dias" target="_blank" rel="noopener noreferrer" class="contact_quick_card">
+                <span class="contact_quick_label">GitHub</span>
+                <span class="contact_quick_val">@pedrovinicius-dias</span>
+              </a>
+            </div>
+
+            <div class="footer_cta_cta u-btn-group">
+              <a href="mailto:diass.pvv@gmail.com" class="btn_main_wrap link-block">
+                <span class="btn_main_inner">
+                  <span class="btn_main_clip">
+                    <span class="btn_main_text">Enviar e-mail</span>
+                    <span aria-hidden="true" class="btn_main_text is-hover">Enviar e-mail</span>
+                  </span>
+                </span>
+                <span class="btn_main_secondary" aria-hidden="true">
+                  <span class="btn_main_icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                      <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                      <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                    </svg>
+                  </span>
+                </span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/pedroviniciusss/" target="_blank" rel="noopener noreferrer" class="btn_main_wrap is-btn-ghost-dark link-block">
+                <span class="btn_main_inner">
+                  <span class="btn_main_clip">
+                    <span class="btn_main_text">Conectar no LinkedIn</span>
+                    <span aria-hidden="true" class="btn_main_text is-hover">Conectar no LinkedIn</span>
+                  </span>
+                </span>
+                <span class="btn_main_secondary" aria-hidden="true">
+                  <span class="btn_main_icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg">
+                      <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="btn_main_svg is-hover">
+                      <path d="M18.5621 6V15.75C18.5621 16.0607 18.3103 16.3125 17.9996 16.3125C17.689 16.3125 17.4371 16.0607 17.4371 15.75V7.3575L6.39714 18.3975C6.17747 18.6172 5.82181 18.6172 5.60214 18.3975C5.38247 18.1778 5.38247 17.8222 5.60214 17.6025L16.6421 6.5625H8.24964C7.93898 6.5625 7.68714 6.31066 7.68714 6C7.68714 5.68934 7.93898 5.4375 8.24964 5.4375H17.9996C18.3103 5.4375 18.5621 5.68934 18.5621 6Z" fill="currentColor"></path>
+                    </svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <div class="g_section_padding is-pad-main"></div>
+        </div>
+      </div>
+
+      <div class="footer_contain u-container">
+        <div class="footer_card">
+          <div class="footer_top u-grid">
+            <div class="footer_column is-1">
+              <a href="#inicio" class="footer_brand link-block">
+                <span class="nav_brand_mark" aria-hidden="true">PV</span>
+                <span class="nav_brand_name">Pedro Vinicius</span>
+              </a>
+              <p class="footer_brand_meta">
+                Pedro Vinicius Dias Almeida — Estudante de Ciência da Computação (IFCE – Campus Iguatu). Desenvolvimento de Software Web, Mobile e Dados.
+              </p>
+            </div>
+
+            <div class="footer_column">
+              <div class="footer_subhead">Navegação</div>
+              <div class="footer_links_wrap">
+                <a href="#inicio" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Início</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Início</span>
+                  </span>
+                </a>
+                <a href="#sobre" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Sobre mim</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Sobre mim</span>
+                  </span>
+                </a>
+                <a href="#stack" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Stack Técnica</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Stack Técnica</span>
+                  </span>
+                </a>
+                <a href="#projetos" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Projetos</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Projetos</span>
+                  </span>
+                </a>
+                <a href="#experiencia" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Experiência</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Experiência</span>
+                  </span>
+                </a>
+                <a href="#trajetoria" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Formação &amp; Certificações</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Formação &amp; Certificações</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="footer_column">
+              <div class="footer_subhead">Projetos</div>
+              <div class="footer_links_wrap">
+                <a href="https://github.com/pedrovinicius-dias/CRUD-php-veiculos" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">CRUD-php-veiculos</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">CRUD-php-veiculos</span>
+                  </span>
+                </a>
+                <a href="https://github.com/pedrovinicius-dias/aidenfitness-frontend" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">aidenfitness-frontend</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">aidenfitness-frontend</span>
+                  </span>
+                </a>
+                <a href="https://github.com/pedrovinicius-dias/Operadores_Python" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Operadores_Python</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Operadores_Python</span>
+                  </span>
+                </a>
+                <a href="https://github.com/pedrovinicius-dias/dnd_sheet_app" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">dnd_sheet_app</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">dnd_sheet_app</span>
+                  </span>
+                </a>
+                <a href="https://github.com/pedrovinicius-dias/buscador_cep" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">buscador_cep</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">buscador_cep</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="footer_column">
+              <div class="footer_subhead">Contato &amp; Credenciais</div>
+              <div class="footer_links_wrap">
+                <a href="https://github.com/pedrovinicius-dias" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">GitHub</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">GitHub</span>
+                  </span>
+                </a>
+                <a href="https://www.linkedin.com/in/pedroviniciusss/" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">LinkedIn</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">LinkedIn</span>
+                  </span>
+                </a>
+                <a href="mailto:diass.pvv@gmail.com" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">E-mail</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">E-mail</span>
+                  </span>
+                </a>
+                <a href="https://wa.me/5588994618572" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">WhatsApp</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">WhatsApp</span>
+                  </span>
+                </a>
+                <a href="https://www.credly.com/badges/06777422-20f2-4877-800a-8de7e2bec819" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Cisco · Prompt Engineering</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Cisco · Prompt Engineering</span>
+                  </span>
+                </a>
+                <a href="https://www.credly.com/badges/792b2a64-47b1-449d-bd13-41b86d6991f9" target="_blank" rel="noopener noreferrer" class="footer_link_wrap link-block">
+                  <span class="footer_main_clip">
+                    <span class="footer_link_text">Cisco · Cybersecurity</span>
+                    <span aria-hidden="true" class="footer_link_text is-hover">Cisco · Cybersecurity</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer_bottom u-grid">
+            <div class="footer_bottom_left">
+              <p class="u-text-style-micro">© 2026 Pedro Vinicius Dias Almeida. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer_text_link u-text-style-micro">
+              <p class="u-text-style-micro">Localização</p>
+              <span>Iguatu, Ceará, Brasil</span>
+            </div>
+            <div class="footer_text_link u-text-style-micro">
+              <p class="u-text-style-micro">Idiomas</p>
+              <span>Português · Inglês (B1) · Espanhol (A2)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Botão Flutuante WhatsApp (Padrão do Vídeo) -->
+  <div class="buy_btn_outer">
+    <a href="https://wa.me/5588994618572" target="_blank" rel="noopener noreferrer" class="buy_btn_wap btn_main_wrap link-block" aria-label="Falar com Pedro Vinicius no WhatsApp">
+      <span class="btn_main_secondary" aria-hidden="true">
+        <span class="btn_main_icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" class="btn_main_svg">
+            <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
+          </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" class="btn_main_svg is-hover">
+            <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
+          </svg>
+        </span>
+      </span>
+      <span class="btn_main_inner">
+        <span class="btn_main_clip">
+          <span class="btn_main_text">Fale no WhatsApp</span>
+          <span aria-hidden="true" class="btn_main_text is-hover">Fale no WhatsApp</span>
+        </span>
+      </span>
+    </a>
+  </div>
+
+  <!-- Toast discreto de confirmação -->
+  <div id="copy-toast" class="copy_toast" role="status" aria-live="polite"></div>
+
+  <!-- Dependências exatamente como estipulado no prompt.md -->
+  <script src="./node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="./node_modules/gsap/dist/SplitText.min.js"></script>
+  <script src="./node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+  <script src="./node_modules/lenis/dist/lenis.min.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>

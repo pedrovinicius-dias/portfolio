@@ -1,0 +1,174 @@
+{
+  "personal": {
+    "name": "Pedro Vinicius Dias Almeida",
+    "headline": "Desenvolvedor de Software & Estudante de Ciência da Computação",
+    "location": "Iguatu, Ceará, Brasil",
+    "email": "diass.pvv@gmail.com",
+    "phone": "(88) 99461-8572",
+    "social": {
+      "github": "https://github.com/pedrovinicius-dias",
+      "githubUsername": "pedrovinicius-dias",
+      "linkedin": "https://www.linkedin.com/in/pedroviniciusss/",
+      "linkedinUsername": "pedroviniciusss"
+    },
+    "bio": "Estudante de Ciência da Computação no IFCE focado em desenvolvimento de software, inteligência artificial aplicada, agentes autônomos (MCP/tool calling) e automação de processos. Experiência prática com arquitetura moderna, desenvolvimento mobile com Flutter, backend com Supabase/SQL e integração de APIs RESTful."
+  },
+  "education": [
+    {
+      "degree": "Bacharelado em Ciência da Computação",
+      "institution": "IFCE – Campus Iguatu",
+      "startDate": "2026-02",
+      "expectedGraduation": "2029-12",
+      "status": "Em andamento"
+    },
+    {
+      "degree": "Técnico em Informática Integrado ao Ensino Médio",
+      "institution": "IFCE – Campus Iguatu",
+      "completionDate": "2025",
+      "status": "Concluído",
+      "highlights": [
+        "Lógica de programação",
+        "Modelagem e manipulação de bancos de dados",
+        "Redes de computadores",
+        "Arquitetura de sistemas e manutenção"
+      ]
+    }
+  ],
+  "skills": {
+    "aiAndAutomation": [
+      "Orquestração de Agentes de IA",
+      "Model Context Protocol (MCP)",
+      "Tool Calling / Function Calling",
+      "Engenharia de Prompts",
+      "RAG & Pesquisa Semântica",
+      "Automação de Processos (n8n)",
+      "Ferramentas AI-driven / Vibe Coding (Cursor, Claude Code, Antigravity, Lovable)"
+    ],
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Dart",
+      "Java",
+      "C",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworksAndLibraries": [
+      "Flutter",
+      "Spring Boot",
+      "Pandas",
+      "NumPy"
+    ],
+    "databasesAndBackend": [
+      "Supabase (PostgreSQL)",
+      "SQLite",
+      "Modelagem Relacional (SQL)",
+      "Integração e Consumo de APIs RESTful"
+    ],
+    "toolsAndInfra": [
+      "Git",
+      "GitHub",
+      "Ambientes Linux (Terminal & Shell Scripting)",
+      "Power BI",
+      "Excel"
+    ],
+    "softSkills": [
+      "Resolução analítica de problemas",
+      "Aprendizado autodidata ágil",
+      "Comunicação técnica clara",
+      "Proatividade",
+      "Trabalho em equipes multidisciplinares"
+    ]
+  },
+  "projects": [
+    {
+      "id": "dnd_sheet_app",
+      "title": "Aplicativo Mobile para Fichas de RPG (dnd_sheet_app)",
+      "date": "03/2026",
+      "repo": "https://github.com/pedrovinicius-dias/dnd_sheet_app",
+      "tags": ["Flutter", "Dart", "Mobile", "State Management", "CI/CD"],
+      "description": "Aplicativo multiplataforma para persistência, cálculo automático de atributos e regras dinâmicas de sistemas de RPG.",
+      "highlights": [
+        "Desenvolvido em Flutter e Dart com arquitetura componentizada",
+        "Controle de estado e gerenciamento robusto de fluxo de dados",
+        "Versionamento de código com boas práticas no GitHub",
+        "Pipeline automatizada para geração e distribuição de releases em APK"
+      ]
+    },
+    {
+      "id": "buscador_cep",
+      "title": "Buscador de CEP (buscador_cep)",
+      "date": "2026",
+      "repo": "https://github.com/pedrovinicius-dias/buscador_cep",
+      "tags": ["TypeScript", "APIs RESTful", "Geolocation", "Async/Await"],
+      "description": "Aplicação web/Node estruturada em TypeScript para consulta instantânea de endereços a partir do CEP.",
+      "highlights": [
+        "Integração com APIs externas de geolocalização e tratamento de respostas em tempo real",
+        "Tipagem estática estrita para confiabilidade e prevenção de erros",
+        "Tratamento robusto de exceções e falhas de rede"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Líder da Equipe de Instalação e Suporte Técnico – FLISoL 2026",
+      "organization": "IFCE – Campus Iguatu",
+      "period": "04/2026 – 05/2026",
+      "responsibilities": [
+        "Coordenação da equipe técnica de instalação, configuração de drivers e particionamento de sistemas operacionais livres (distribuições Linux)",
+        "Coautoria do relatório oficial de extensão do evento",
+        "Atendimento direto a usuários e participantes para resolução de incompatibilidades de hardware e conectividade de rede"
+      ]
+    },
+    {
+      "role": "Monitor de Laboratório de Informática",
+      "organization": "IFCE – Campus Iguatu",
+      "period": "2024 – 2025",
+      "responsibilities": [
+        "Suporte técnico a alunos e docentes durante aulas práticas de programação e informática básica/avançada",
+        "Manutenção lógica de computadores e estações de trabalho",
+        "Automação de planilhas para consolidação de cadastros e relatórios institucionais"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Prompt Like an Engineer",
+      "issuer": "Cisco Networking Academy",
+      "duration": "9h",
+      "year": "2026",
+      "credentialId": "06777422-20f2-4877-800a-8de7e2bec819",
+      "skillsCovered": "Engenharia de prompts, estruturação de contexto, otimização de saídas de LLMs e resolução de problemas orientados a IA"
+    },
+    {
+      "title": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "duration": "6h",
+      "year": "2026",
+      "credentialId": "792b2a64-47b1-449d-bd13-41b86d6991f9",
+      "skillsCovered": "Integridade de sistemas, segurança em aplicações, controle de acesso e proteção de dados"
+    },
+    {
+      "title": "Participação no Siará Tech Summit",
+      "issuer": "Siará Tech Summit",
+      "year": "10/2025",
+      "skillsCovered": "Tendências do mercado tech, inovação digital, inteligência artificial e processos escaláveis"
+    }
+  ],
+  "languagesSpoken": [
+    {
+      "language": "Português",
+      "proficiency": "Nativo"
+    },
+    {
+      "language": "Inglês",
+      "proficiency": "Intermediário (B1)",
+      "details": "Leitura e compreensão técnica de documentações de APIs, bibliotecas de IA e arquitetura de software"
+    },
+    {
+      "language": "Espanhol",
+      "proficiency": "Básico (A2)"
+    }
+  ]
+}
